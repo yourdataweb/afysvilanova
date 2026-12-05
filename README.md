@@ -1,15 +1,15 @@
 # Afys vilanova, SL — website
 
-Static site for **Afys vilanova, SL**, store at Plaça de Soler i Gustems, 11 BJS, Vilanova i la Geltrú.
+Static site for **Afys vilanova, SL**, a local shop at Plaça de Soler i Gustems, 11 BJS, Vilanova i la Geltrú.
 
 Three languages, server-rendered HTML per locale, plain CSS and one small
 progressive-enhancement script. No framework, no runtime dependencies.
 
 ## Live site
 
-- **Catalan (default):** <https://afysvilanova.vilanovailageltru.info/>
-- **Spanish:** <https://afysvilanova.vilanovailageltru.info/es/>
-- **English:** <https://afysvilanova.vilanovailageltru.info/en/>
+- **Catalan (default):** <https://afys-vilanova-sl.vilanovailageltru.info/>
+- **Spanish:** <https://afys-vilanova-sl.vilanovailageltru.info/es/>
+- **English:** <https://afys-vilanova-sl.vilanovailageltru.info/en/>
 
 ## Page structure
 
@@ -63,7 +63,7 @@ run `node scripts/build.mjs`, commit the regenerated HTML. Do not hand-edit the 
 
 Pushing to `main` runs `.github/workflows/deploy-aws.yml`: it builds the site, authenticates
 to AWS with OIDC (no stored keys) and uploads to
-`s3://dr-static-websites/vilanovailageltru.info/afysvilanova/`. The subdomain is served from the
+`s3://dr-static-websites/vilanovailageltru.info/afys-vilanova-sl/`. The subdomain is served from the
 bucket's CDN, so a deploy is live within a few minutes.
 
 ## Technical notes

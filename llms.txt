@@ -1,10 +1,10 @@
 # Afys vilanova, SL
 
-> Assessoria a Plaça de Soler i Gustems, 11 BJS, Vilanova i la Geltrú. Afys vilanova, SL, amb atenció directa i telèfon de contacte.
+> Assessoria a Plaça de Soler i Gustems, 11 BJS, , Vilanova i la Geltrú. Afys vilanova, SL, amb atenció directa i telèfon de contacte.
 
 Assessoria · Vilanova i la Geltrú.
 
-Afys vilanova, SL és assessoria a Plaça de Soler i Gustems, 11 BJS, a Vilanova i la Geltrú.
+Afys vilanova, SL és assessoria a Plaça de Soler i Gustems, 11 BJS, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://afysvilanova.vilanovailageltru.info/) — default
-- [Español](https://afysvilanova.vilanovailageltru.info/es/)
-- [English](https://afysvilanova.vilanovailageltru.info/en/)
+- [Català](https://afys-vilanova-sl.vilanovailageltru.info/) — default
+- [Español](https://afys-vilanova-sl.vilanovailageltru.info/es/)
+- [English](https://afys-vilanova-sl.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://afysvilanova.vilanovailageltru.info
-- Sitemap: https://afysvilanova.vilanovailageltru.info/sitemap.xml
+- Home: https://afys-vilanova-sl.vilanovailageltru.info
+- Sitemap: https://afys-vilanova-sl.vilanovailageltru.info/sitemap.xml
